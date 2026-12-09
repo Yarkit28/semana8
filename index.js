@@ -1,6 +1,7 @@
 import express from 'express';
 import usuariosRouter from './routes/usuarios.routes.js';
 import productosRouter from './routes/productos.routes.js';
+import db from './db.js';
 
 const app = express();
 
